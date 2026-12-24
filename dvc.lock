@@ -34,7 +34,11 @@ stages:
     outs:
     - path: metrics/baseline.json
       hash: md5
+<<<<<<< HEAD
       md5: eb1f971cc8c787295e06cee5e6e78e20
+=======
+      md5: e87d4b2d08d593dcf09ee39f684b386c
+>>>>>>> 9927753 (Update ML pipeline metrics and dvc.lock)
       size: 110
   train:
     cmd: python -m src.train
@@ -72,10 +76,18 @@ stages:
     outs:
     - path: metrics/fasttext.json
       hash: md5
+<<<<<<< HEAD
       md5: 3ca117697536d48547b614427946fc11
       size: 234
     - path: models
       hash: md5
       md5: b20fa9a0ebd2b7a9d5bca48d8e4d9661.dir
+=======
+      md5: 97c89b440f4a0eb319ccd0c4abf58586
+      size: 235
+    - path: models
+      hash: md5
+      md5: 180c1c5b38fda921027b281241ae20c3.dir
+>>>>>>> 9927753 (Update ML pipeline metrics and dvc.lock)
       size: 81858027
       nfiles: 4
